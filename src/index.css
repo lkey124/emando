@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  ----brand: #1d4d3e;
+  ----brand-deep: #14382c;
+  ----brand-mid: #24624b;
+  ----brand-moss: #4b7c59;
+  ----brand-leaf: #85b573;
+  ----brand-clay: #c25b35;
+  ----brand-bark: #3a2619;
+  ----white: #fffaf3;
+  ----text: #2c463c;
+  ----line: #e3d6c2;
+  ----accent-tint: #eef3e1;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #fffaf3;
+}
+
+body {
+  margin: 0;
+  background-color: #fffaf3;
+  color: #162922;
+  font-family: "Lexend", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+.font-phudu {
+  font-family: "Phudu", sans-serif;
+}
+
+.font-lexend {
+  font-family: "Lexend", sans-serif;
+}
+
+/* Desktop 1440px stage scales cleanly on medium viewports (768px..1439px) */
+@media (min-width: 768px) and (max-width: 1439px) {
+  .desktop-stage-zoom {
+    zoom: calc(100vw / 1440px);
+  }
+}

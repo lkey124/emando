@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1477" height="540" viewBox="0 0 1477 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="Pha Line Gradient Fade" d="M0 0H1477V540H0V0Z" fill="url(#paint0_linear_0_6)"/>
+<defs>
+<linearGradient id="paint0_linear_0_6" x1="114.365" y1="112" x2="1591.36" y2="112" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFFAF3"/>
+<stop offset="0.4" stop-color="#FFFAF3"/>
+<stop offset="0.5" stop-color="#FFFAF3" stop-opacity="0.92"/>
+<stop offset="0.64" stop-color="#FFFAF3" stop-opacity="0.45"/>
+<stop offset="0.84" stop-color="#FFFAF3" stop-opacity="0.04"/>
+<stop offset="1" stop-color="#FFFAF3" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>
